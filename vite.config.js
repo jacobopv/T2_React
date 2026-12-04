@@ -2,10 +2,7 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
-// ⚠️ Cambia esto por el nombre EXACTO de tu repositorio de GitHub.
-// Ejemplo: si tu repo es https://usuario.github.io/T1_React/  ->  '/T1_React/'
-// En local déjalo como '/'.
-const BASE = '/'
+const BASE = 'https://github.com/jacobopv/T2_React'
 
 // https://vite.dev/config/
 export default defineConfig({
