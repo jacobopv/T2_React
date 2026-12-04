@@ -18,9 +18,8 @@
 
 🚀 **Visita y explora la página web:**
 
-👉 [Phone Zone - Ver proyecto en línea](https://TU_USUARIO.github.io/T1_react/)
+👉 [Phone Zone - Ver proyecto en línea](https://jacobopv.github.io/T2_React/)
 
-> Reemplaza `TU_USUARIO` por tu usuario de GitHub.
 
 ---
 
